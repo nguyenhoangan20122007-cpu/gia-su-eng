@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh sách gia sư Tiếng Anh online 1 kèm 1 | Hoang An Family English</title>
+  <meta name="description" content="Danh sách gia sư Tiếng Anh online 1 kèm 1 chất lượng cao. Lọc gia sư theo quốc tịch (Philippines, bản ngữ, Anh, Mỹ, Canada), xem CV, bằng cấp TEFL/TESOL và video intro giọng nói.">
+  <meta name="keywords" content="gia sư tiếng anh giao tiếp, danh sách gia sư tiếng anh online, giáo viên bản ngữ dạy tiếng anh, hoang an family english, tìm gia sư tiếng anh">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Danh sách gia sư Tiếng Anh online 1 kèm 1 | Hoang An Family English">
+  <meta property="og:description" content="Danh sách gia sư Tiếng Anh online 1 kèm 1 chất lượng cao. Lọc gia sư theo quốc tịch, xem CV và nghe giọng nói trước khi học.">
+  <meta property="og:image" content="assets/logo.png">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Danh sách gia sư Tiếng Anh online 1 kèm 1 | Hoang An Family English">
+  <meta property="twitter:description" content="Danh sách gia sư Tiếng Anh online 1 kèm 1 chất lượng cao. Lọc gia sư theo quốc tịch, xem CV và nghe giọng nói trước khi học.">
+  <meta property="twitter:image" content="assets/logo.png">
+
+  <!-- Favicon / Icon Link -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  
+  <!-- Google Fonts - Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --ink: #0f172a; /* Slate 900 */
+      --muted: #475569; /* Slate 600 */
+      --line: #e2e8f0; /* Slate 200 */
+      --soft: #f8fafc; /* Slate 50 */
+      --blue: #2563eb; /* Blue 600 */
+      --blue-dark: #1d4ed8; /* Blue 700 */
+      --blue-light: #eff6ff; /* Blue 50 */
+      --green: #10b981; /* Emerald 500 */
+      --red: #ef4444;
+      --white: #ffffff;
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 25px -5px rgba(15, 23, 42, 0.12), 0 8px 10px -6px rgba(15, 23, 42, 0.12);
+      --radius-sm: 6px;
+      --radius: 12px;
+      --radius-lg: 16px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: #f8fafc;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; transition: all 0.2s ease; }
+    button { font: inherit; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .nav {
+      width: min(1120px, calc(100% - 32px));
+      min-height: 70px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 17px;
+    }
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+      border-radius: var(--radius-sm);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      color: var(--muted);
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+    .nav-links a.active {
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .nav-links a.highlight-link {
+      color: var(--blue);
+      background: var(--blue-light);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .nav-links a.highlight-link:hover {
+      background: var(--blue);
+      color: var(--white);
+    }
+    .nav-cta,
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 18px;
+      border-radius: var(--radius);
+      color: #fff;
+      background: var(--green);
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 0;
+    }
+    .nav-cta:hover,
+    .btn:hover {
+      background: #059669;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(16, 185, 129, 0.3);
+    }
+
+    .page-hero {
+      color: #fff;
+      background:
+        linear-gradient(90deg, rgba(8, 25, 53, 0.96) 0%, rgba(13, 52, 97, 0.88) 50%, rgba(15, 23, 42, 0.4) 100%),
+        url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80") center / cover;
+    }
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    .page-hero .container {
+      padding: 80px 0;
+    }
+    .eyebrow {
+      display: inline-flex;
+      min-height: 32px;
+      align-items: center;
+      padding: 0 16px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #bfdbfe;
+    }
+    h1 {
+      max-width: 800px;
+      margin: 20px 0 16px;
+      font-size: clamp(34px, 5.5vw, 54px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      max-width: 660px;
+      margin: 0;
+      color: #e2e8f0;
+      font-size: 17.5px;
+      line-height: 1.6;
+    }
+    section { padding: 80px 0; }
+    .section-title {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 3.5vw, 40px);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .section-text {
+      max-width: 710px;
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .filter-btn {
+      min-height: 42px;
+      padding: 0 20px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      background: #fff;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.2s ease;
+    }
+    .filter-btn:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+    .filter-btn.active {
+      color: #fff;
+      border-color: var(--blue);
+      background: var(--blue);
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+    }
+    .teachers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .teacher-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background: #fff;
+      box-shadow: var(--shadow);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .teacher-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    .teacher-photo {
+      min-height: 210px;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      padding: 24px;
+      color: #fff;
+      background: linear-gradient(135deg, #2563eb, #10b981);
+    }
+    .teacher-photo.native {
+      background: linear-gradient(135deg, #1e293b, #475569);
+    }
+    .teacher-photo.premium {
+      background: linear-gradient(135deg, #0f172a, #f97316);
+    }
+    .avatar {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 80px;
+      height: 80px;
+      border: 3px solid rgba(255, 255, 255, 0.9);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-size: 26px;
+      font-weight: 800;
+      box-shadow: var(--shadow);
+    }
+    .teacher-photo h2 {
+      max-width: 100%;
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .teacher-body { padding: 24px; }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .tag {
+      min-height: 26px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 10px;
+      border-radius: 999px;
+      color: var(--blue-dark);
+      background: var(--blue-light);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .teacher-body p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .teacher-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .outline-btn,
+    .solid-btn {
+      min-height: 42px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14px;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .outline-btn {
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: #fff;
+    }
+    .outline-btn:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+      background: var(--blue-light);
+    }
+    .solid-btn {
+      border: 0;
+      color: #fff;
+      background: var(--blue);
+    }
+    .solid-btn:hover {
+      background: var(--blue-dark);
+    }
+
+    .floating-contact {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 30;
+      display: flex;
+      gap: 10px;
+    }
+    .float-btn {
+      min-width: 56px;
+      min-height: 56px;
+      padding: 0 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.2);
+      font-weight: 800;
+      transition: all 0.2s ease;
+    }
+    .float-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.3);
+    }
+    .float-call { background: var(--red); }
+    .float-zalo { background: #0068ff; }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(8px);
+    }
+    .modal.open { display: flex; }
+    .modal-panel {
+      width: min(980px, 100%);
+      max-height: min(860px, calc(100vh - 48px));
+      overflow: auto;
+      border-radius: var(--radius-lg);
+      background: #fff;
+      box-shadow: var(--shadow-lg);
+      animation: modalOpen 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes modalOpen {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .modal-head {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+    .modal-head h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .close-btn {
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      cursor: pointer;
+      font-size: 22px;
+      line-height: 1;
+      transition: all 0.2s ease;
+      display: grid;
+      place-items: center;
+    }
+    .close-btn:hover {
+      background: var(--soft);
+      border-color: var(--muted);
+    }
+    .modal-body {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+    }
+    .cv-sidebar {
+      padding: 28px;
+      border-right: 1px solid var(--line);
+      background: var(--soft);
+    }
+    .cv-main { padding: 28px; }
+    .cv-photo {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      color: #fff;
+      background: var(--blue);
+      font-size: 30px;
+      font-weight: 800;
+      box-shadow: var(--shadow);
+    }
+    .cv-meta {
+      display: grid;
+      gap: 8px;
+      margin: 20px 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .cv-block { margin-top: 24px; }
+    .cv-block h3 {
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #cbd5e1;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .cv-list {
+      padding: 0;
+      margin: 20px 0 0;
+      list-style: none;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .cv-list li {
+      display: flex;
+      gap: 10px;
+      margin: 12px 0;
+      line-height: 1.5;
+    }
+    .cv-list li::before {
+      content: "✓";
+      color: var(--green);
+      font-weight: 800;
+    }
+    .video-box {
+      margin-top: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #0f172a;
+      box-shadow: var(--shadow);
+    }
+    .video-placeholder {
+      min-height: 220px;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      color: #fff;
+      text-align: center;
+      background:
+        linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)),
+        url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80") center / cover;
+    }
+    .play {
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: var(--green);
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 10px rgba(16, 185, 129, 0.4);
+    }
+    .play:hover {
+      transform: scale(1.1);
+      background: #059669;
+    }
+    .cv-image {
+      width: 100%;
+      display: block;
+      margin-top: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .teachers-grid { grid-template-columns: 1fr 1fr; }
+      .modal-body { grid-template-columns: 1fr; }
+      .cv-sidebar {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+    }
+    @media (max-width: 640px) {
+      .nav { width: min(100% - 24px, 1120px); }
+      .brand span:last-child { max-width: 160px; line-height: 1.15; }
+      .nav-cta { min-height: 38px; padding: 0 12px; font-size: 13px; }
+      .container { width: min(100% - 24px, 1120px); }
+      .page-hero .container { padding: 48px 0; }
+      section { padding: 48px 0; }
+      .teachers-grid,
+      .teacher-actions { grid-template-columns: 1fr; }
+      .floating-contact {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+      }
+      .float-btn { flex: 1; }
+      .modal { padding: 12px; }
+      .modal-panel { max-height: calc(100vh - 24px); }
+      .modal-head,
+      .cv-sidebar,
+      .cv-main { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo.png" alt="Hoang An Family English Logo">
+        <span>Hoang An Family English</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="gia-su.html" class="active">Gia sư</a>
+        <a href="bang-gia.html">Bảng giá</a>
+        <a href="phat-am.html" class="highlight-link">Ví dụ Phát âm</a>
+      </div>
+      <a class="nav-cta" href="tel:0989983484">Gọi 0989983484</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Hồ sơ gia sư</span>
+        <h1>Lọc theo quốc tịch, xem CV và video intro trước khi chọn giáo viên.</h1>
+        <p class="lead">Khách có thể xem chứng chỉ, kinh nghiệm, kỹ năng, mức học phí và ảnh CV gốc của giáo viên ngay trên trang này.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Danh sách gia sư</h2>
+        <p class="section-text">Dữ liệu CV của cô Beverley Anne du Plessis đã được thêm từ hồ sơ anh/chị gửi. Các giáo viên mẫu khác có thể thay bằng hồ sơ thật sau.</p>
+
+        <div class="filters" role="group" aria-label="Lọc giáo viên theo quốc tịch">
+          <button class="filter-btn active" type="button" data-filter="all">Tất cả</button>
+          <button class="filter-btn" type="button" data-filter="Philippines">Philippines</button>
+          <button class="filter-btn" type="button" data-filter="South Africa">Bản ngữ</button>
+          <button class="filter-btn" type="button" data-filter="United Kingdom">Anh</button>
+          <button class="filter-btn" type="button" data-filter="United States">Mỹ</button>
+          <button class="filter-btn" type="button" data-filter="Canada">Canada</button>
+        </div>
+
+        <div class="teachers-grid" id="teachersGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-contact" aria-label="Liên hệ nhanh">
+    <a class="float-btn float-call" href="tel:0989983484">Gọi</a>
+    <a class="float-btn float-zalo" href="https://zalo.me/0989983484">Zalo</a>
+  </div>
+
+  <div class="modal" id="cvModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">Hồ sơ gia sư</h2>
+        <button class="close-btn" type="button" aria-label="Đóng hồ sơ" id="closeModal">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const teachers = [
+      {
+        id: "beverley-du-plessis",
+        name: "Beverley Anne du Plessis",
+        initials: "BD",
+        nationality: "South Africa",
+        group: "Bản ngữ",
+        price: "85k / 30 phút",
+        accent: "South African English",
+        certificate: "120-Hour Advanced TEFL Certificate, Tefel University - Online (2025)",
+        education: ["Diploma in Child Day Care - Intec College (1992)", "Graduated Gr 12"],
+        languages: ["English", "Afrikaans"],
+        summary: "Warm, patient, and dedicated Online English Teacher with experience teaching children and adults at beginner and intermediate levels. Skilled in creating structured, engaging lessons that build confidence in speaking, reading, and understanding English.",
+        experience: [
+          "Online English Teacher - Freelance",
+          "1 year experience",
+          "Taught English online to children and adults",
+          "Designed interactive lessons for vocabulary, reading and pronunciation",
+          "Provided positive feedback to build learner confidence",
+          "Delivered lessons using Zoom and ClassIn"
+        ],
+        skills: [
+          "Clear English communication",
+          "Online classroom management",
+          "Creative lesson planning",
+          "Teaching kids and adults",
+          "Patience and adaptability",
+          "Zoom and ClassIn proficiency",
+          "Professional and reliable",
+          "Supportive teaching style"
+        ],
+        strengths: [
+          "Warm, friendly teaching presence",
+          "Strong organisational skills",
+          "Passion for early childhood development",
+          "Quick to learn new digital tools"
+        ],
+        intro: "Bấm nút bên dưới để mở trang ví dụ phát âm thực tế của giáo viên Hoang An Family English.",
+        cvImage: "assets/beverley-cv.png",
+        cardStyle: "native"
+      }
+    ];
+
+    const teachersGrid = document.getElementById("teachersGrid");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const modal = document.getElementById("cvModal");
+    const modalBody = document.getElementById("modalBody");
+    const modalTitle = document.getElementById("modalTitle");
+    const closeModal = document.getElementById("closeModal");
+
+    function listItems(items) {
+      return items.map(item => `<li>${item}</li>`).join("");
+    }
+
+    function renderTeachers(filter = "all") {
+      const visibleTeachers = filter === "all"
+        ? teachers
+        : teachers.filter(teacher => teacher.nationality === filter || teacher.group === filter);
+
+      if (visibleTeachers.length === 0) {
+        teachersGrid.innerHTML = `<p style="grid-column: 1/-1; text-align: center; color: var(--muted); padding: 40px 0;">Không tìm thấy giáo viên nào phù hợp.</p>`;
+        return;
+      }
+
+      teachersGrid.innerHTML = visibleTeachers.map(teacher => `
+        <article class="teacher-card" data-nationality="${teacher.nationality}">
+          <div class="teacher-photo ${teacher.cardStyle}">
+            <div class="avatar">${teacher.initials}</div>
+            <h2>${teacher.name}</h2>
+          </div>
+          <div class="teacher-body">
+            <div class="tags">
+              <span class="tag">${teacher.nationality}</span>
+              <span class="tag">${teacher.price}</span>
+              <span class="tag">${teacher.certificate.split(",")[0]}</span>
+            </div>
+            <p>${teacher.summary}</p>
+            <div class="teacher-actions">
+              <button class="outline-btn" type="button" data-cv="${teacher.id}">Xem CV</button>
+              <button class="solid-btn" type="button" data-video="${teacher.id}">Video intro</button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function openTeacherModal(id, focusVideo = false) {
+      const teacher = teachers.find(item => item.id === id);
+      if (!teacher) return;
+
+      if (focusVideo) {
+        window.location.href = "phat-am.html";
+        return;
+      }
+
+      modalTitle.textContent = teacher.name;
+      modalBody.innerHTML = `
+        <aside class="cv-sidebar">
+          <div class="cv-photo">${teacher.initials}</div>
+          <h3>${teacher.group}</h3>
+          <div class="cv-meta">
+            <span>Quốc tịch: ${teacher.nationality}</span>
+            <span>Giọng: ${teacher.accent}</span>
+            <span>Học phí: ${teacher.price}</span>
+            <span>Ngôn ngữ: ${teacher.languages.join(", ")}</span>
+          </div>
+          <div class="cv-block">
+            <h3>Bằng cấp</h3>
+            <ul class="cv-list">
+              <li>${teacher.certificate}</li>
+              ${listItems(teacher.education)}
+            </ul>
+          </div>
+          <div class="cv-block">
+            <h3>Kỹ năng</h3>
+            <ul class="cv-list">${listItems(teacher.skills)}</ul>
+          </div>
+        </aside>
+        <section class="cv-main">
+          <div class="cv-block" style="margin-top:0">
+            <h3>Professional Summary</h3>
+            <p>${teacher.summary}</p>
+          </div>
+          <div class="cv-block">
+            <h3>Online Teaching Experience</h3>
+            <ul class="cv-list">${listItems(teacher.experience)}</ul>
+          </div>
+          <div class="cv-block">
+            <h3>Additional Strengths</h3>
+            <ul class="cv-list">${listItems(teacher.strengths)}</ul>
+          </div>
+          <div class="cv-block" id="introBlock">
+            <h3>Video Intro</h3>
+            <div class="video-box">
+              <div class="video-placeholder" onclick="window.location.href='phat-am.html'">
+                <div>
+                  <div class="play">▶</div>
+                  <strong>${teacher.intro}</strong>
+                  <p style="margin:10px 0 0;color:#bfdbfe">Click vào đây để sang trang nghe thử phát âm của giáo viên.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          ${teacher.cvImage ? `
+          <div class="cv-block">
+            <h3>Ảnh CV gốc</h3>
+            <img class="cv-image" src="${teacher.cvImage}" alt="CV gốc của ${teacher.name}">
+          </div>` : ""}
+        </section>
+      `;
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeTeacherModal() {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    filterButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        filterButtons.forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+        renderTeachers(button.dataset.filter);
+      });
+    });
+
+    teachersGrid.addEventListener("click", event => {
+      const cvButton = event.target.closest("[data-cv]");
+      const videoButton = event.target.closest("[data-video]");
+      if (cvButton) openTeacherModal(cvButton.dataset.cv, false);
+      if (videoButton) openTeacherModal(videoButton.dataset.video, true);
+    });
+
+    closeModal.addEventListener("click", closeTeacherModal);
+    modal.addEventListener("click", event => {
+      if (event.target === modal) closeTeacherModal();
+    });
+    window.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeTeacherModal();
+    });
+
+    renderTeachers();
+  </script>
+</body>
+</html>
